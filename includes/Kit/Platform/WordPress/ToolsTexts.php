@@ -87,5 +87,19 @@ final class ToolsTexts
     public const KEY_COPIED = 'Der Schlüssel ist in der Zwischenablage.';
     public const KEY_COPY_FAIL = 'Kopieren hat nicht geklappt. Der Schlüssel steht jetzt markiert im Feld, bitte mit Strg+C (Mac: Cmd+C) kopieren.';
     public const ERROR = 'Die Seite konnte gerade nicht geladen werden.';
+    // Konto verbinden (Kit 1.19)
+    public const ACC_TITLE = \Mgd\WpSeoTool\Kit\Account\AccountTexts::TITLE;
+    public const ACC_CONNECTED = \Mgd\WpSeoTool\Kit\Account\AccountTexts::CONNECTED;
+    public const ACC_OPEN_TEXT = \Mgd\WpSeoTool\Kit\Account\AccountTexts::OPEN_TEXT;
+    public const ACC_CONNECT = \Mgd\WpSeoTool\Kit\Account\AccountTexts::CONNECT;
+    public const ACC_REGISTER = \Mgd\WpSeoTool\Kit\Account\AccountTexts::REGISTER;
+    public const ACC_OPEN = \Mgd\WpSeoTool\Kit\Account\AccountTexts::OPEN;
+    public const ACC_DISCONNECT = \Mgd\WpSeoTool\Kit\Account\AccountTexts::DISCONNECT;
+    public const ACC_DISCONNECTED = \Mgd\WpSeoTool\Kit\Account\AccountTexts::DISCONNECTED;
+    public const ACC_HINT = \Mgd\WpSeoTool\Kit\Account\AccountTexts::HINT;
+    public const ACC_NEED_REPORT = \Mgd\WpSeoTool\Kit\Account\AccountTexts::NEED_REPORT;
+    public const ACC_OFFLINE = \Mgd\WpSeoTool\Kit\Account\AccountTexts::OFFLINE;
+    public const ACC_FAIL = \Mgd\WpSeoTool\Kit\Account\AccountTexts::FAIL;
+    public const ACC_VERIFY_FAIL = \Mgd\WpSeoTool\Kit\Account\AccountTexts::VERIFY_FAIL;
     public const RETRY = 'Das hat nicht geklappt. Bitte lade die Seite neu und versuche es noch einmal.';
 }
