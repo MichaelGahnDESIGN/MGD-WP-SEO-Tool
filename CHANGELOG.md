@@ -1,5 +1,11 @@
 # Changelog
 
+## Unveröffentlicht
+
+- Farben des Werkzeugs nur noch in Schwarz, Weiß und Rot, Prüfpunkte als Hinweistafeln.
+- Dunkle Ansicht, wenn das Gerät dunkel eingestellt ist.
+- URL-Leiste am Handy bündig.
+
 ## [2.5.1] - 2026-12-03
 
 - Eigene Primärfarbe aus MGD Tools jetzt auch auf Knöpfen, Schildern und Links, im Dunkel-Modus automatisch gut lesbar.
