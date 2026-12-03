@@ -1,10 +1,11 @@
 # Changelog
 
-## Unveröffentlicht
+## [2.5.2] - 2026-12-03
 
 - Farben des Werkzeugs nur noch in Schwarz, Weiß und Rot, Prüfpunkte als Hinweistafeln.
 - Dunkle Ansicht, wenn das Gerät dunkel eingestellt ist.
 - URL-Leiste am Handy bündig.
+- Neuer Baukasten (MGD Tools mit einheitlichem Seitenkopf und Lizenzkarte).
 
 ## [2.5.1] - 2026-12-03
 

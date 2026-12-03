@@ -44,6 +44,10 @@ Die Suchvorschau bietet Google und Bing sowie Desktop und Mobil. Titel und Besch
 
 Das Plugin setzt WordPress 6.5 und PHP 8.1 voraus. Vor einer Live-Auslieferung sollten PHP-Syntax, WordPress-Coding-Standards und die Darstellung in der konkreten Divi-Installation geprüft werden.
 
+## Hell und dunkel
+
+Das Werkzeug passt sich Deinem Gerät an: Ist dort die dunkle Ansicht eingestellt, wird es dunkel. Die Suchvorschau bleibt weiß, wie bei Google und Bing.
+
 ## MGD Tools: Updates, An/Aus und Lizenz
 
 Alles zum Plugin findest Du im WordPress-Menü unter **MGD Tools**.
