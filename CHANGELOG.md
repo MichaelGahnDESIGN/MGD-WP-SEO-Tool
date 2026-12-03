@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.3] - 2026-12-03
+
+- Neuer Baukasten (1.22.5).
+
 ## [2.5.2] - 2026-12-03
 
 - Farben des Werkzeugs nur noch in Schwarz, Weiß und Rot, Prüfpunkte als Hinweistafeln.
