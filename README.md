@@ -52,6 +52,8 @@ Das Werkzeug passt sich Deinem Gerät an: Ist dort die dunkle Ansicht eingestell
 
 Alles zum Plugin findest Du im WordPress-Menü unter **MGD Tools**.
 
+- **Eigene Seite:** Unter **MGD Tools → WP-SEO-Tool** steht in kurzen Schritten, wie Du das Tool auf eine Seite bringst. Den Shortcode kannst Du dort anklicken und kopieren. Einstellungen gibt es nicht, es wird nichts gespeichert.
+
 1. **Übersicht und Updates:** Hier siehst Du, ob eine neue Version da ist. Der Knopf **Jetzt prüfen** sucht selbst nach Updates. Er installiert nichts von allein.
 2. **Aktivieren und Deaktivieren:** Jedes MGD-Plugin hat dort einen Schalter. So kannst Du das WP-SEO-Tool an- oder ausschalten, ohne die Plugin-Liste zu öffnen.
 3. **Lizenz:** Dort steht je Plugin, ob es Free oder Pro ist und ob die Lizenz gültig ist. Das WP-SEO-Tool ist gratis und braucht keinen Schlüssel.

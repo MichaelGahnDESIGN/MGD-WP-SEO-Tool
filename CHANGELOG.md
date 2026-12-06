@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.4] - 2026-12-06
+
+- Eigene Seite unter MGD Tools: "WP-SEO-Tool" mit Erklärung und Shortcode zum Kopieren (hell, dunkel, Handy).
+
 ## [2.5.3] - 2026-12-03
 
 - Neuer Baukasten (1.22.5).
