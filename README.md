@@ -2,6 +2,11 @@
 
 Ein eigenständiges, datensparsames WordPress-Plugin für einen Meta-Titel-/Meta-Beschreibungs-Check direkt auf der Website.
 
+## Neu in 2.5.7
+
+- Ist der Lizenzserver nicht erreichbar, bleibt Pro jetzt 7 Tage an. Danach läuft das Plugin mit den Free-Funktionen weiter.
+- Klarere Hinweise im Lizenzmenü.
+
 ## Neu in 2.5.6
 
 - MGD Tools hat ein neues Design: Das Menü ist in Gruppen aufgeteilt, die Lizenz-Seite ist übersichtlicher.
