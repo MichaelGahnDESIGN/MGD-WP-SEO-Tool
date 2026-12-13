@@ -2,6 +2,11 @@
 
 Ein eigenständiges, datensparsames WordPress-Plugin für einen Meta-Titel-/Meta-Beschreibungs-Check direkt auf der Website.
 
+## Neu in 2.5.6
+
+- MGD Tools hat ein neues Design: Das Menü ist in Gruppen aufgeteilt, die Lizenz-Seite ist übersichtlicher.
+- "Pro buchen" siehst du nur noch ohne Pro. Mit Pro gibt es "Konto verwalten".
+
 ## Funktionen
 
 - Google- und Social-Vorschau mit frei wählbarer Vorschau-URL
