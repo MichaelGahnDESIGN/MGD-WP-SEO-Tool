@@ -15,7 +15,7 @@ $checks = array(
 	'keine festen Farben'         => 0 === preg_match( '/#[0-9a-fA-F]{3,6}\b|rgb\(/', $html ),
 	'kein Streifen links'         => ! str_contains( $html, 'border-left' ),
 	'Seite im Hauptfile'          => str_contains( $main, "'frame' => true" ) && str_contains( $main, 'Hier stellst du WP-SEO-Tool ein.' ),
-	'Version gleich'              => 1 === preg_match( '/Version: 2\.5\.7/', $main ) && str_contains( $main, "'MGD_WP_SEO_TOOL_VERSION', '2.5.7'" ),
+	'Version gleich'              => 1 === preg_match( '/Version: 2\.5\.8/', $main ) && str_contains( $main, "'MGD_WP_SEO_TOOL_VERSION', '2.5.8'" ),
 );
 $fail = 0;
 foreach ( $checks as $name => $ok ) {
